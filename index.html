@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile Card</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+            color: #e0e0e0;
+        }
+
+        .profile-card {
+            background-color: #2c2c2c;
+            border-radius: 20px;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            max-width: 350px;
+            box-sizing: border-box;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .profile-header {
+            width: 100%;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .profile-picture {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .profile-details {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            width: 100%;
+            gap: 8px;
+            text-align: left;
+        }
+
+        .name-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 5px;
+        }
+
+        .profile-details h1 {
+            margin: 0;
+            font-size: 1.5em;
+            color: #f0f0f0;
+            font-weight: 600;
+        }
+
+        .verified-badge {
+            color: #2a85ec;
+            font-size: 1em;
+        }
+
+        .profile-description {
+            color: #b0b0b0;
+            font-size: 0.95em;
+            line-height: 1.4;
+            margin: 0;
+            margin-bottom: 20px;
+        }
+
+        .profile-stats {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            margin-top: 15px;
+            margin-bottom: 20px;
+            gap: 15px;
+        }
+
+        .stat-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 0.9em;
+            color: #b0b0b0;
+        }
+
+        .stat-item i {
+            color: #888;
+        }
+
+        .follow-button {
+            background-color: #3a3a3a;
+            color: #f0f0f0;
+            border: none;
+            border-radius: 12px;
+            padding: 12px 25px;
+            font-size: 1em;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            width: 100%;
+            justify-content: center;
+        }
+
+        .follow-button:hover {
+            background-color: #4a4a4a;
+            transform: translateY(-2px);
+        }
+
+        .follow-button i {
+            font-size: 0.9em;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1em;
+        }
+
+        /* Icon styling */
+        .detail-item span.icon {
+            font-weight: bold;
+            color: #4a4a4a;
+            font-size: 1.2em;
+        }
+
+        a {
+            color: #3498db;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #93ff7d;
+        }
+
+        .fa-facebook {
+            color: #46b0f7;
+        }
+
+
+        /* Responsive adjustments */
+        @media (max-width: 400px) {
+            .profile-card {
+                padding: 20px;
+                max-width: 95%;
+            }
+
+            .profile-details h1 {
+                font-size: 1.4em;
+            }
+
+            .profile-description,
+            .stat-item {
+                font-size: 0.85em;
+            }
+
+            .profile-stats {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .email {
+                font-size: .80rem;
+            }
+
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="profile-card">
+        <div class="profile-header">
+            <img src="KaungKhant_profile.png" alt="Profile Picture" class="profile-picture">
+        </div>
+
+        <div class="profile-details">
+            <div class="name-wrapper">
+                <h1>Kaung Khant</h1>
+                <i class="fas fa-check-circle verified-badge"></i>
+            </div>
+            <p class="profile-description">
+                A Programmer focused on Backend Development. 
+            </p>
+            <div class="detail-item">
+                <i class="fa-brands fa-github"></i>
+                <span>GitHub:</span> <a href="https://github.com/kaungkhantcoder">kaungkhantcoder</a>
+            </div>
+            <div class="detail-item">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Email:</span> <a href="mailto:kaungkhantcoder@gmail.com" class="email">kaungkhantcoder@gmail.com</a>
+            </div>
+            <div class="detail-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Location:</span> Yangon, Myanmar
+            </div>
+
+            <div class="profile-stats">
+                <button class="follow-button">
+                    <a href="https://www.facebook.com/share/1AZ6sL6W2c/">Follow</a><i class="fa-brands fa-facebook"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
